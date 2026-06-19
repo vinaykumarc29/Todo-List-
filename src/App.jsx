@@ -52,7 +52,6 @@ function App() {
 
   useEffect(()=>{
     let localTodos = JSON.parse(localStorage.getItem('todos'));
-    console.log(localTodos.length >0);
     if(localTodos){
       setTodoList(localTodos);
     }
